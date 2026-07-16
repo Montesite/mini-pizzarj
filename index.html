@@ -1,73 +1,675 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mini Pizza RJ - Prático, Rápido e Gostoso | Mini Pizzas Artesanais</title>
-    <meta name="description" content="Mini Pizza RJ - Empresa familiar desde os anos 80. Oferecemos mini pizzas artesanais para pessoas físicas e jurídicas. Prático, rápido e gostoso!" />
-    <meta name="keywords" content="mini pizza, pizza artesanal, Rio de Janeiro, delivery, empresa familiar, buffet, festas, lanchonetes" />
-    <meta name="author" content="Mini Pizza RJ" />
-    
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://minipizzarj.com.br/" />
-    <meta property="og:title" content="Mini Pizza RJ - Prático, Rápido e Gostoso" />
-    <meta property="og:description" content="Mini pizzas artesanais feitas com amor pela família desde os anos 80. Atendemos pessoas físicas e jurídicas no Rio de Janeiro." />
-    <meta property="og:image" content="/lovable-uploads/be0e2bdd-f1b3-419c-b83a-790e3709ddfd.png" />
-    
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://minipizzarj.com.br/" />
-    <meta property="twitter:title" content="Mini Pizza RJ - Prático, Rápido e Gostoso" />
-    <meta property="twitter:description" content="Mini pizzas artesanais feitas com amor pela família desde os anos 80." />
-    <meta property="twitter:image" content="/lovable-uploads/be0e2bdd-f1b3-419c-b83a-790e3709ddfd.png" />
-    
-    <!-- Favicon -->
-    <link rel="icon" href="/lovable-uploads/be0e2bdd-f1b3-419c-b83a-790e3709ddfd.png" type="image/png">
-    
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Structured Data -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Restaurant",
-      "name": "Mini Pizza RJ",
-      "description": "Mini pizzas artesanais - Prático, rápido e gostoso",
-      "url": "https://minipizzarj.com.br",
-      "telephone": "+5521997075667",
-      "email": "ADM.MINIPIZZARJ@GMAIL.COM",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Rua Iturbides Esteves 9",
-        "addressLocality": "Rio de Janeiro",
-        "addressRegion": "RJ",
-        "addressCountry": "BR"
-      },
-      "sameAs": [
-        "https://www.instagram.com/minipizzarj/",
-        "https://www.facebook.com/minipizzarj/"
-      ],
-      "founder": {
-        "@type": "Person",
-        "name": "Gerlane"
-      },
-      "foundingDate": "1980"
-    }
-    </script>
-  </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Pizza RJ - Prático, Rápido e Gostoso | Mini Pizzas Artesanais</title>
+  <meta name="description" content="Mini Pizza RJ - Empresa familiar desde os anos 80. Oferecemos mini pizzas artesanais para pessoas físicas e jurídicas. Prático, rápido e gostoso!" />
+  <meta name="keywords" content="mini pizza, pizza artesanal, Rio de Janeiro, delivery, empresa familiar, buffet, festas, lanchonetes" />
+  <meta name="author" content="Mini Pizza RJ" />
 
-  <body>
-    <div id="root"></div>
-    <!-- Rodapé MonteSite - Atualização Automática -->
-    <div id="montesite-footer-badge"></div>
-    <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
-    <!-- IMPORTANT: DO NOT REMOVE THIS SCRIPT TAG OR THIS VERY COMMENT! -->
-    <script src="https://cdn.gpteng.co/gptengineer.js" type="module"></script>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://minipizzarj.com.br/" />
+  <meta property="og:title" content="Mini Pizza RJ - Prático, Rápido e Gostoso" />
+  <meta property="og:description" content="Mini pizzas artesanais feitas com amor pela família desde os anos 80. Atendemos pessoas físicas e jurídicas no Rio de Janeiro." />
+  <meta property="og:image" content="assets/logo.png" />
+
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://minipizzarj.com.br/" />
+  <meta property="twitter:title" content="Mini Pizza RJ - Prático, Rápido e Gostoso" />
+  <meta property="twitter:description" content="Mini pizzas artesanais feitas com amor pela família desde os anos 80." />
+  <meta property="twitter:image" content="assets/logo.png" />
+
+  <link rel="icon" href="assets/logo.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css?v=2">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Mini Pizza RJ",
+    "description": "Mini pizzas artesanais - Prático, rápido e gostoso",
+    "url": "https://minipizzarj.com.br",
+    "telephone": "+5521970612407",
+    "email": "ADM.MINIPIZZARJ@GMAIL.COM",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Iturbides Esteves 9",
+      "addressLocality": "Rio de Janeiro",
+      "addressRegion": "RJ",
+      "addressCountry": "BR"
+    },
+    "sameAs": [
+      "https://www.instagram.com/minipizzarj/",
+      "https://www.facebook.com/minipizzarj/"
+    ],
+    "founder": {
+      "@type": "Person",
+      "name": "Gerlane"
+    },
+    "foundingDate": "1980"
+  }
+  </script>
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="#inicio" class="header-logo">
+        <img src="assets/logo.png" alt="Mini Pizza RJ - Logo">
+        <div class="header-logo-text">
+          <h1><span class="text-primary">Mini Pizza</span> <span class="text-accent font-script">RJ</span></h1>
+          <span class="tagline">Prático, Rápido e Gostoso</span>
+        </div>
+      </a>
+
+      <nav class="nav-desktop">
+        <a class="nav-link" href="#inicio">Início</a>
+        <a class="nav-link" href="#sobre">Sobre</a>
+        <a class="nav-link" href="#produtos">Produtos</a>
+        <a class="nav-link" href="#depoimentos">Depoimentos</a>
+        <a class="nav-link" href="#localizacao">Localização</a>
+        <a class="nav-link" href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-cta">
+        <button class="btn btn-primary" data-wa-message="Olá! Gostaria de saber mais sobre as mini pizzas da Mini Pizza RJ.">Fazer Pedido</button>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu-close" id="menuClose" aria-label="Fechar menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    <nav>
+      <a class="nav-link" href="#inicio">Início</a>
+      <a class="nav-link" href="#sobre">Sobre</a>
+      <a class="nav-link" href="#produtos">Produtos</a>
+      <a class="nav-link" href="#depoimentos">Depoimentos</a>
+      <a class="nav-link" href="#localizacao">Localização</a>
+      <a class="nav-link" href="#contato">Contato</a>
+      <button class="btn btn-primary" data-wa-message="Olá! Gostaria de saber mais sobre as mini pizzas da Mini Pizza RJ.">Fazer Pedido</button>
+    </nav>
+  </div>
+
+  <!-- Hero -->
+  <section id="inicio" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-badge">Empresa Familiar desde os anos 80</span>
+
+          <h1 class="hero-title">
+            <span class="script">Mini Pizza</span><br>
+            RJ
+          </h1>
+
+          <p class="hero-slogan">"Prático, Rápido e Gostoso"</p>
+
+          <p class="hero-text">
+            Mini pizzas artesanais feitas com amor pela família.
+            Tradição que passou de geração em geração, agora no Rio de Janeiro.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-accent btn-lg" data-wa-message="Olá! Gostaria de fazer um pedido das mini pizzas.">
+              Fazer Pedido Agora
+              <svg class="icon-right" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+            <a href="#sobre" class="btn btn-outline btn-lg">Nossa História</a>
+          </div>
+
+          <div class="hero-stats">
+            <div>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              Receita tradicional familiar
+            </div>
+            <div>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              Atendemos todo o Rio de Janeiro
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-glow"></div>
+          <div class="hero-card-inner tilt">
+            <img src="assets/hero-variedade.jpg" alt="Variedade de Mini Pizzas">
+            <h3>Para Todos os Gostos</h3>
+            <p>Atendemos pessoas físicas e jurídicas. Perfeito para festas, eventos, lanchonetes e muito mais!</p>
+            <div class="hero-card-stats">
+              <div><div class="num" data-count-to="40" data-suffix="+">0+</div><div>Anos de Tradição</div></div>
+              <div><div class="num" data-count-to="100" data-suffix="%">0%</div><div>Satisfação</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#sobre" class="hero-scroll" aria-label="Rolar para próxima seção">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+    </a>
+  </section>
+
+  <!-- About -->
+  <section id="sobre" class="section-padding about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag animate-on-scroll">Nossa História</span>
+        <h2 class="animate-on-scroll">Uma Tradição que <span class="text-primary font-script">Atravessa Gerações</span></h2>
+        <p class="animate-on-scroll">
+          Conheça a história da Mini Pizza RJ, uma empresa familiar que nasceu do amor pela culinária
+          e se reinventou para continuar levando sabor às famílias cariocas.
+        </p>
+      </div>
+
+      <div class="about-row">
+        <div class="about-copy animate-on-scroll">
+          <h3>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            A História da Família
+          </h3>
+          <p>
+            A Mini Pizza RJ é uma empresa familiar que nasceu nos anos 80, no interior do Espírito Santo,
+            idealizada pela matriarca <strong>Gerlane</strong>. Uma mulher visionária que tinha o sonho de
+            compartilhar o sabor único de suas mini pizzas artesanais.
+          </p>
+          <p>
+            Ao mudar para o Rio de Janeiro, os caminhos a levaram a trabalhar em outra área,
+            o que acabou ocasionando o encerramento das atividades. Mas uma boa receita familiar
+            nunca se perde...
+          </p>
+          <div class="about-quote">
+            "Em 2020, devido à crise mundial ocasionada pela pandemia, Gerlane, suas filhas e neta
+            reformularam o conceito das mini pizzas e voltaram a vender como fonte de renda."
+          </div>
+        </div>
+
+        <div class="about-media animate-on-scroll">
+          <div class="decor"></div>
+          <img src="assets/historia-familia.jpg" alt="Mini pizzas artesanais da Mini Pizza RJ com diversos sabores">
+          <div class="about-caption">
+            <h4>Tradição Familiar</h4>
+            <p>Receitas passadas de geração em geração, com muito amor e carinho</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-row reverse">
+        <div class="about-media animate-on-scroll">
+          <div class="decor"></div>
+          <video src="assets/video-historia.mp4" autoplay loop muted playsinline></video>
+          <div class="about-badge">Desde 2020</div>
+        </div>
+
+        <div class="about-copy animate-on-scroll">
+          <h3>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            O Renascimento
+          </h3>
+          <p>
+            No início, os amigos começaram a comprar e divulgar. Logo depois, os amigos dos amigos,
+            amigos dos amigos dos amigos... <strong>até que virou um sucesso!</strong>
+          </p>
+          <p>
+            O que começou como uma necessidade se transformou novamente no sonho realizado de uma família.
+            O boca a boca fez com que a Mini Pizza RJ conquistasse o coração dos cariocas.
+          </p>
+          <div class="about-quote alt">
+            <strong>Hoje:</strong> A Mini Pizza RJ tem como clientes pessoas jurídicas
+            (empresas de serviços de alimentos, escolas, casas de festas, buffets e lanchonetes)
+            e pessoas físicas.
+          </div>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="card about-card service-card animate-on-scroll">
+          <div class="icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-primary"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div>
+          <h4>Amor em Cada Fatia</h4>
+          <p>Cada mini pizza é feita com ingredientes selecionados e muito carinho, mantendo a tradição familiar que começou nos anos 80.</p>
+        </div>
+        <div class="card about-card service-card animate-on-scroll">
+          <div class="icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-primary"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></div>
+          <h4>Qualidade Reconhecida</h4>
+          <p>A qualidade das nossas mini pizzas é reconhecida por clientes em todo o Rio de Janeiro, pessoas físicas e empresas.</p>
+        </div>
+        <div class="card about-card service-card animate-on-scroll">
+          <div class="icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-primary"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <h4>Tradição e Inovação</h4>
+          <p>Mais de 40 anos de tradição familiar, sempre se reinventando para atender as necessidades dos nossos clientes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="produtos" class="section-padding products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag animate-on-scroll">Nossos Produtos</span>
+        <h2 class="animate-on-scroll">Mini Pizzas <span class="text-primary font-script">Artesanais</span></h2>
+        <p class="animate-on-scroll">
+          Oferecemos mini pizzas para todos os tipos de ocasião e cliente,
+          mantendo sempre a qualidade e o sabor que nos tornaram referência.
+        </p>
+      </div>
+
+      <div class="char-grid">
+        <div class="char-card animate-on-scroll">
+          <div class="icon-circle"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></div>
+          <h3>Prático</h3>
+          <p>Fácil de servir e consumir em qualquer ocasião</p>
+        </div>
+        <div class="char-card animate-on-scroll">
+          <div class="icon-circle"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+          <h3>Rápido</h3>
+          <p>Aquecimento rápido, sabor na hora que você quiser</p>
+        </div>
+        <div class="char-card animate-on-scroll">
+          <div class="icon-circle"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div>
+          <h3>Gostoso</h3>
+          <p>Sabor tradicional que conquista todos os paladares</p>
+        </div>
+      </div>
+
+      <div class="product-grid">
+        <div class="product-card tilt animate-on-scroll">
+          <div class="product-media" id="produtoFisicasMedia">
+            <img src="assets/produto-prato.jpg" alt="Para Pessoas Físicas 1">
+            <img src="assets/produto-logo.jpg" alt="Para Pessoas Físicas 2" class="hidden">
+            <div class="product-dots" id="produtoFisicasDots">
+              <button class="active" aria-label="Imagem 1"></button>
+              <button aria-label="Imagem 2"></button>
+            </div>
+            <div class="icon-badge"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          </div>
+          <div class="product-body">
+            <h3>Para Pessoas Físicas</h3>
+            <p>Mini pizzas perfeitas para sua família, festas pessoais e momentos especiais</p>
+            <div class="product-features">
+              <div><span></span>Entrega em domicílio</div>
+              <div><span></span>Diversos sabores</div>
+              <div><span></span>Perfeito para festas</div>
+              <div><span></span>Preço acessível</div>
+            </div>
+            <button class="btn btn-primary btn-block" data-wa-message="Olá! Gostaria de saber mais sobre as mini pizzas para pessoas físicas.">
+              Solicitar Orçamento
+              <svg class="icon-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card tilt animate-on-scroll">
+          <div class="product-media">
+            <video src="assets/video-empresas.mp4" autoplay loop muted playsinline></video>
+            <div class="icon-badge"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg></div>
+          </div>
+          <div class="product-body">
+            <h3>Para Empresas</h3>
+            <p>Soluções corporativas para lanchonetes, buffets, escolas e casas de festas</p>
+            <div class="product-features">
+              <div><span></span>Fornecimento em grande quantidade</div>
+              <div><span></span>Preços especiais</div>
+              <div><span></span>Logística especializada</div>
+              <div><span></span>Parcerias duradouras</div>
+            </div>
+            <button class="btn btn-primary btn-block" data-wa-message="Olá! Gostaria de saber mais sobre as mini pizzas para empresas.">
+              Solicitar Orçamento
+              <svg class="icon-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="products-cta animate-on-scroll">
+        <div class="products-cta-box">
+          <h3>Quer experimentar nossas <span class="text-primary font-script">Mini Pizzas</span>?</h3>
+          <p>Entre em contato conosco pelo WhatsApp e descubra por que somos a escolha preferida de famílias e empresas em todo o Rio de Janeiro.</p>
+          <button class="btn btn-accent btn-lg" data-wa-message="Olá! Gostaria de saber mais sobre as mini pizzas para informações gerais.">
+            Falar no WhatsApp
+            <svg class="icon-right" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="depoimentos" class="section-padding" style="background:#fff;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag animate-on-scroll">Depoimentos</span>
+        <h2 class="animate-on-scroll">O que nossos <span class="text-primary font-script">Clientes Dizem</span></h2>
+        <p class="animate-on-scroll">A satisfação dos nossos clientes é nossa maior conquista. Veja o que eles falam sobre nossas mini pizzas artesanais.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="card testimonial-card service-card animate-on-scroll">
+          <div class="testimonial-top">
+            <svg class="quote" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg>
+            <div class="stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+          </div>
+          <p class="testimonial-content">"As mini pizzas da Mini Pizza RJ são simplesmente incríveis! O sabor me lembra da infância, aquela comida feita com carinho. Sempre peço para as festas da família."</p>
+          <div class="testimonial-person">
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b1fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Maria Silva">
+            <div><h4>Maria Silva</h4><p>Cliente Pessoa Física</p></div>
+          </div>
+        </div>
+
+        <div class="card testimonial-card service-card animate-on-scroll">
+          <div class="testimonial-top">
+            <svg class="quote" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg>
+            <div class="stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+          </div>
+          <p class="testimonial-content">"Trabalho com a Mini Pizza RJ há 2 anos. A qualidade é sempre consistente e meus clientes adoram. A logística de entrega é perfeita e o atendimento é excepcional."</p>
+          <div class="testimonial-person">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="João Santos">
+            <div><h4>João Santos</h4><p>Proprietário de Lanchonete</p></div>
+          </div>
+        </div>
+
+        <div class="card testimonial-card service-card animate-on-scroll">
+          <div class="testimonial-top">
+            <svg class="quote" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg>
+            <div class="stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+          </div>
+          <p class="testimonial-content">"Descobri a Mini Pizza RJ através de uma amiga e desde então são minha primeira opção para eventos. Prático, gostoso e sempre um sucesso com os convidados!"</p>
+          <div class="testimonial-person">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Ana Costa">
+            <div><h4>Ana Costa</h4><p>Organizadora de Eventos</p></div>
+          </div>
+        </div>
+
+        <div class="card testimonial-card service-card animate-on-scroll">
+          <div class="testimonial-top">
+            <svg class="quote" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg>
+            <div class="stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+          </div>
+          <p class="testimonial-content">"As mini pizzas são um sucesso na nossa cantina escolar. As crianças adoram e os pais aprovam a qualidade. Parceria que já dura mais de 1 ano!"</p>
+          <div class="testimonial-person">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Carlos Oliveira">
+            <div><h4>Carlos Oliveira</h4><p>Diretor de Escola</p></div>
+          </div>
+        </div>
+
+        <div class="card testimonial-card service-card animate-on-scroll">
+          <div class="testimonial-top">
+            <svg class="quote" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg>
+            <div class="stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+          </div>
+          <p class="testimonial-content">"Quando não tenho tempo de cozinhar, as mini pizzas da Mini Pizza RJ salvam meu dia! Meus filhos preferem elas a qualquer pizza grande. Sabor caseiro incomparável."</p>
+          <div class="testimonial-person">
+            <img src="https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Lucia Ferreira">
+            <div><h4>Lucia Ferreira</h4><p>Dona de Casa</p></div>
+          </div>
+        </div>
+
+        <div class="card testimonial-card service-card animate-on-scroll">
+          <div class="testimonial-top">
+            <svg class="quote" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg>
+            <div class="stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+          </div>
+          <p class="testimonial-content">"A Mini Pizza RJ é nossa parceira há 3 anos. A qualidade nunca decepciona e nossos clientes sempre elogiam. Recomendo de olhos fechados para qualquer evento!"</p>
+          <div class="testimonial-person">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Roberto Lima">
+            <div><h4>Roberto Lima</h4><p>Proprietário de Buffet</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="animate-on-scroll">
+        <div class="testimonial-banner">
+          <div class="testimonial-banner-grid">
+            <div>
+              <img src="assets/testemunhos-bandeja.jpg" alt="Bandeja de Mini Pizzas">
+            </div>
+            <div class="testimonial-banner-text">
+              <div class="testimonial-banner-rating">
+                <div class="stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <span>5.0 - Baseado em centenas de avaliações</span>
+              </div>
+              <h3>Junte-se aos nossos <span class="text-primary">Clientes Satisfeitos</span></h3>
+              <p>Faça seu pedido hoje e descubra por que somos a escolha preferida para mini pizzas artesanais no Rio de Janeiro.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contato" class="section-padding contact">
+    <div class="contact-blob top"></div>
+    <div class="contact-blob bottom"></div>
+
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag animate-on-scroll">Entre em Contato</span>
+        <h2 class="animate-on-scroll">Faça seu <span class="text-primary font-script">Pedido Agora</span></h2>
+        <p class="animate-on-scroll">Entre em contato conosco para fazer seu pedido de mini pizzas artesanais. Atendemos pessoas físicas e empresas em todo o Rio de Janeiro.</p>
+      </div>
+
+      <div class="card contact-card animate-on-scroll">
+        <div class="contact-grid">
+          <div>
+            <h3>Informações de Contato</h3>
+            <p>Para fazer pedidos de mini pizzas, solicitar orçamentos para eventos ou esclarecer dúvidas, utilize um dos canais de atendimento abaixo. Atendemos todo o Rio de Janeiro com muito carinho.</p>
+
+            <div class="contact-info-list">
+              <a class="contact-info-item" href="https://wa.me/5521970612407" target="_blank" rel="noopener noreferrer">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.72 1.6l-.468.339a1 1 0 0 0-.286 1.246 12 12 0 0 0 5.99 5.83z"/></svg>
+                <div><h4>WhatsApp</h4><p>(21) 97061-2407</p></div>
+              </a>
+              <a class="contact-info-item" href="mailto:ADM.MINIPIZZARJ@GMAIL.COM">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <div><h4>E-mail</h4><p>ADM.MINIPIZZARJ@GMAIL.COM</p></div>
+              </a>
+              <a class="contact-info-item" href="https://maps.google.com/?q=Rua+Iturbides+Esteves+9+Rio+de+Janeiro" target="_blank" rel="noopener noreferrer">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                <div><h4>Endereço</h4><p>Rua Iturbides Esteves, 9 - Rio de Janeiro - RJ</p></div>
+              </a>
+              <div class="contact-info-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <div><h4>Horário de Atendimento</h4><p>Segunda a Domingo, das 8h às 20h</p></div>
+              </div>
+            </div>
+
+            <div>
+              <h4 style="font-size:1.1rem; margin-bottom:1rem;">Siga-nos nas Redes Sociais</h4>
+              <div class="social-links">
+                <a href="https://www.instagram.com/minipizzarj/" target="_blank" rel="noopener noreferrer" aria-label="Instagram - @minipizzarj">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                </a>
+                <a href="https://www.facebook.com/minipizzarj/" target="_blank" rel="noopener noreferrer" aria-label="Facebook - Mini Pizza RJ">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-highlight">
+            <div class="contact-highlight-box">
+              <img src="assets/logo.png" alt="Mini Pizza RJ">
+              <h3>Atendimento Personalizado</h3>
+              <p>Clique no botão do WhatsApp no canto inferior direito da tela para falar diretamente conosco e fazer seu pedido de mini pizzas artesanais.</p>
+              <div class="quote-line">
+                <strong>"Prático, Rápido e Gostoso"</strong><br>
+                <span>Tempo médio de resposta: 15 minutos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-wrap animate-on-scroll" id="localizacao">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.123456789!2d-43.2096!3d-22.9068!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997e58a085b7af%3A0x4d11c63b264aa0!2sRua%20Iturbides%20Esteves%2C%209%20-%20Rio%20de%20Janeiro%20-%20RJ!5e0!3m2!1spt-BR!2sbr!4v1627909542948!5m2!1spt-BR!2sbr"
+          allowfullscreen loading="lazy"
+          title="Localização - Mini Pizza RJ - Rua Iturbides Esteves, 9"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/logo.png" alt="Mini Pizza RJ">
+            <div>
+              <h3><span class="text-primary">Mini Pizza</span> <span class="text-accent font-script">RJ</span></h3>
+              <p>Prático, Rápido e Gostoso</p>
+            </div>
+          </div>
+          <p class="desc">Mini pizzas artesanais feitas com amor pela família desde os anos 80. Tradição que atravessa gerações.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/minipizzarj/" target="_blank" rel="noopener noreferrer" aria-label="Instagram - @minipizzarj">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.facebook.com/minipizzarj/" target="_blank" rel="noopener noreferrer" aria-label="Facebook - Mini Pizza RJ">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Links Rápidos</h4>
+          <div class="footer-links">
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre Nós</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#depoimentos">Depoimentos</a>
+            <a href="#contato">Contato</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Nossos Clientes</h4>
+          <div class="footer-links">
+            <a href="#produtos">Pessoas Físicas</a>
+            <a href="#produtos">Lanchonetes</a>
+            <a href="#produtos">Buffets</a>
+            <a href="#produtos">Escolas</a>
+            <a href="#produtos">Casas de Festas</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Contato</h4>
+          <div class="footer-contact">
+            <span>(21) 97061-2407</span>
+            <span>ADM.MINIPIZZARJ@GMAIL.COM</span>
+            <span>Rua Iturbides Esteves, 9</span>
+            <span>Rio de Janeiro - RJ</span>
+            <span>Segunda a Domingo</span>
+            <span>8h às 20h</span>
+          </div>
+        </div>
+      </div>
+
+      <hr class="footer-divider">
+
+      <div class="footer-bottom">
+        <div>
+          <p class="copy">© <span id="year"></span> Mini Pizza RJ. Todos os direitos reservados.</p>
+          <p class="made-with">
+            Feito com
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            pela família <span class="font-script text-accent" style="margin-left:.25rem;">Mini Pizza RJ</span>
+          </p>
+        </div>
+        <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp floating button -->
+  <div class="whatsapp-wrap" id="waWrap">
+    <div class="whatsapp-popup" id="waPopup">
+      <div class="whatsapp-popup-top">
+        <h3>Quer fazer um pedido?</h3>
+        <button id="waClose" aria-label="Fechar">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <p>Olá! Estamos aqui para atender você. Faça seu pedido de mini pizzas ou tire suas dúvidas.</p>
+      <div class="brand-line">
+        <img src="assets/logo.png" alt="Mini Pizza RJ">
+        Mini Pizza RJ
+      </div>
+      <button class="whatsapp-start-btn" id="waStart">
+        <img src="assets/whatsapp-icon.png" alt="WhatsApp">
+        Iniciar conversa
+      </button>
+    </div>
+
+    <button class="whatsapp-fab" id="waFab" aria-label="WhatsApp - Mini Pizza RJ">
+      <span class="whatsapp-ripple"></span>
+      <img src="assets/whatsapp-icon.png" alt="WhatsApp">
+    </button>
+  </div>
+
+  <script src="script.js?v=2"></script>
+</body>
 </html>
